@@ -9,4 +9,6 @@
 <p> 𝕄 𝕪  𝕘 𝕠 𝕕 ,  𝕞 𝕪  𝕦 𝕟 𝕚 𝕧 𝕖 𝕣 𝕤 𝕖</p>
 <p>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</p>
 
+![](https://komarev.com/ghpvc/?username=iridescentdreams)
+
 </div>
