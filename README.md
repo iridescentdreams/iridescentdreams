@@ -1,8 +1,7 @@
 
 <div align="center">
 
-  ![ae403454bb2551fdd665a625a63a959b](https://github.com/user-attachments/assets/6912e693-80aa-44a0-8fba-cf03b52a95b0)
-
+![7abb006fef4383f6910046f7248b2101](https://github.com/user-attachments/assets/638e81c0-7460-458a-b915-119e19da8966)
 
 </div>
 <div align="center">
